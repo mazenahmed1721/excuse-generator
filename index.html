@@ -16,16 +16,16 @@
         </p>
         <p class="question">What's the problem?</p>
         <div class="buttons">
-            <button>School</button>
-            <button>Friends</button>
-            <button>Other</button>
+            <button onclick="generate('school')">School</button>
+            <button onclick="generate('friends')">Friends</button>
+            <button onclick="generate('other')">Other</button>
         </div>
         <div class="result">
             <span>YOUR EXCUSE:</span>
-            <p if="excuse"> Your excuse will appear here....</p>
+            <p id="excuse"> Your excuse will appear here....</p>
         </div>
-        <button class="generate">Give me another one</button>
+        <button class="generate" onclick="generateRandom()">Give me another one</button>
     </main>
-    
+<script src="script.js"></script>
 </body>
 </html>

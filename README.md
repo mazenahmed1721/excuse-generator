@@ -12,7 +12,7 @@ the web lets you choose the situation exuse (school friends or other) and give y
 
 ## demo link
 
-[text](https://mazenahmed1721.github.io/excuse-generator/)
+[Demo Link](https://mazenahmed1721.github.io/excuse-generator/)
 
 ## Built it With
 
